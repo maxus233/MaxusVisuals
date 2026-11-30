@@ -1,9 +1,19 @@
-
 {
+  "schema": 1,
   "clientVersion": "1.0.0",
   "minecraft": "1.21.11",
   "fabricLoader": null,
-  "files": [],
-  "news": [],
-  "cleanDirs": []
+  "files": [
+    {
+      "path": "mods/fabric-api.jar",
+      "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f",
+      "size": 2426039
+    },
+    {
+      "path": "mods/maxus-visuals.jar",
+      "sha256": "143300390b7088af1d9a3cc552e77d9f870ffb5112458f596a85e62a8ab8d66c",
+      "size": 1770985
+    }
+  ],
+  "news": []
 }
